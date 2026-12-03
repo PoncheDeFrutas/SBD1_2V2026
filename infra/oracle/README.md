@@ -31,7 +31,7 @@ cp .env.example .env
 Copy-Item .env.example .env
 ```
 
-Editar `.env` y establecer una contraseña:
+Editar `.env` y establecer una contraseña propia (no reutilizar la del ejemplo):
 
 ```env
 ORACLE_PWD=TuPasswordSeguro2026
@@ -96,16 +96,16 @@ jdbc:oracle:thin:@//localhost:1521/FREEPDB1
 
 ## 5. Creación del usuario
 
-Desde la conexión `SYSTEM`, abrir el script [01_crear_usuario.sql](scripts/01_crear_usuario.sql).
+Desde la conexión `SYSTEM`, abrir el script [01_create_user.sql](scripts/01_create_user.sql).
 
-Reemplazar la contraseña de ejemplo y ejecutar el script.
+Copiar el contenido a una hoja de trabajo de SQL Developer, reemplazar la contraseña de ejemplo y ejecutar el script (F5). No guardar la contraseña personal en el archivo versionado.
 
 Crear una segunda conexión:
 
 | Parámetro | Valor |
 |---|---|
 | Nombre | Oracle - LAB |
-| Usuario | `LAB_BD1` |
+| Usuario | `LAB_DB1` |
 | Contraseña | Asignada en el script |
 | Tipo de conexión | Básico |
 | Host | `localhost` |
@@ -113,16 +113,18 @@ Crear una segunda conexión:
 | Nombre del servicio | `FREEPDB1` |
 | Rol | Por defecto |
 
-Utilizar `SYSTEM` únicamente para tareas administrativas y `LAB_BD1` para la creación de tablas, consultas y demás operaciones.
+Utilizar `SYSTEM` únicamente para tareas administrativas y `LAB_DB1` para la creación de tablas, consultas y demás operaciones.
 
 ## 6. Verificar el funcionamiento
 
-Desde la conexión `LAB_BD1`, ejecutar el script [02_prueba_conexion.sql](scripts/02_prueba_conexion.sql).
+Desde la conexión `LAB_DB1`, ejecutar el script [02_test_connection.sql](scripts/02_test_connection.sql) con F5. Ejecutarlo una sola vez desde un esquema sin la tabla `test_table`.
 
-Verificar que la tabla `prueba` se haya creado correctamente y que la siguiente consulta devuelva el registro insertado:
+Comprobar que el usuario y el esquema sean `LAB_DB1` y que la PDB sea `FREEPDB1`.
+
+Verificar que la tabla `test_table` se haya creado correctamente y que la siguiente consulta devuelva el registro insertado:
 
 ```sql
-SELECT * FROM prueba;
+SELECT * FROM test_table;
 ```
 
 ## 7. Administración del servicio
@@ -141,7 +143,7 @@ Ejecutar los comandos desde el directorio `infra/oracle`.
 
 ## 8. Persistencia de datos
 
-Los datos de Oracle se almacenan en el volumen `oracle_data`.
+Los datos de Oracle se almacenan en el volumen `oracle_data` (`sbd1-oracle_oracle_data` en Docker).
 
 | Comando | ¿Conserva los datos? |
 |---|---|
@@ -157,10 +159,16 @@ docker compose down
 docker compose up -d
 ```
 
-Una vez disponible, conectarse nuevamente como `LAB_BD1` y consultar la tabla `prueba`.
+Una vez disponible, conectarse nuevamente como `LAB_DB1` y consultar la tabla `test_table`.
 
 ```sql
-SELECT * FROM prueba;
+SELECT * FROM test_table;
+```
+
+Al finalizar la comprobación, se puede eliminar la tabla de prueba:
+
+```sql
+DROP TABLE test_table;
 ```
 
 **Advertencia:** `docker compose down -v` elimina el volumen y toda la información almacenada en la base de datos.
