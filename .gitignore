@@ -1,0 +1,25 @@
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Temporal Files
+*.log
+*.tmp
+*.bak
+*.dmp
+
+# Database Data
+oracle_data/
+sqlserver_data/
+
+# Node.js Dependecies
+node_modules/
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
