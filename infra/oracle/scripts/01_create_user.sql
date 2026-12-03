@@ -1,0 +1,15 @@
+-- SBD1
+-- Create user and grant privileges
+-- Use SYSTEM user to execute this script
+
+CREATE USER LAB_DB1
+    IDENTIFIED BY "password123"
+    DEFAULT TABLESPACE USERS
+    TEMPORARY TABLESPACE TEMP
+    QUOTA UNLIMITED ON USERS;
+
+GRANT CREATE SESSION,
+    CREATE TABLE,
+    CREATE VIEW,
+    CREATE SEQUENCE
+TO LAB_DB1;
