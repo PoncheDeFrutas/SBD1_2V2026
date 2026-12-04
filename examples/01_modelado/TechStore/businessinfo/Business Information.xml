@@ -1,7 +1,7 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<BusinessInfoDesign class="oracle.dbtools.crest.model.businessinfo.BusinessInfoDesign" name="Business Information" id="839899E1-4986-AA13-23AB-88C48BBA0266">
+<BusinessInfoDesign class="oracle.dbtools.crest.model.businessinfo.BusinessInfoDesign" name="Business Information" id="6296C154-BFE4-BC03-5561-FBDCDE87BE0E">
 <createdBy>Josue</createdBy>
-<createdTime>2026-12-03 21:40:06 UTC</createdTime>
+<createdTime>2026-12-04 03:20:56 UTC</createdTime>
 <ownerDesignName>TechStore</ownerDesignName>
 <shouldBeOpen>false</shouldBeOpen>
 </BusinessInfoDesign>

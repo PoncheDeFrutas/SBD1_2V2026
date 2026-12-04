@@ -1,0 +1,91 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1D465189-B70C-5E17-C9CA-0F865BF4F5C6" name="DETALLE_PEDIDO">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-04 03:27:11 UTC</createdTime>
+<ownerDesignName>TechStore</ownerDesignName>
+<engineerTo>
+<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cantidad" id="61BBDB49-109F-CB60-491E-25961C050CBD">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-04 03:27:18 UTC</createdTime>
+<ownerDesignName>TechStore</ownerDesignName>
+<engineerTo>
+<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="precio_venta" id="4129163B-5B9F-BCAD-8F03-4959CF99C787">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-04 03:27:28 UTC</createdTime>
+<ownerDesignName>TechStore</ownerDesignName>
+<engineerTo>
+<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_pedido" id="454E244E-549A-7CBD-773F-B41800E2A34E">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-04 03:31:10 UTC</createdTime>
+<generatorID>28E9C238-ED1E-4017-DAD9-774266625FED</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<engineerTo>
+<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+</engineerTo>
+<referedAttribute>F7A051E4-3422-69A4-C4D2-E9B2526373EC</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_producto" id="19E68387-3162-9DD0-B0F6-CED012C9FF7A">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-04 03:32:09 UTC</createdTime>
+<generatorID>F896D3E3-971B-5740-1A2C-BCD9783EBD9B</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<engineerTo>
+<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+</engineerTo>
+<referedAttribute>63729FEB-5DE1-5F96-2700-F9D88D487586</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="EBA1105B-6B0A-3398-E9D3-1A76AD793BDE" name="DETALLE_PEDIDO PK">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-04 03:31:58 UTC</createdTime>
+<ownerDesignName>TechStore</ownerDesignName>
+<engineerTo>
+<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>454E244E-549A-7CBD-773F-B41800E2A34E</attributeRef>
+<attributeRef>19E68387-3162-9DD0-B0F6-CED012C9FF7A</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="842B6217-392E-093A-E457-06FFB97B5B02" name="PEDIDO">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-04 03:24:00 UTC</createdTime>
+<ownerDesignName>TechStore</ownerDesignName>
+<engineerTo>
+<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_pedido" id="F7A051E4-3422-69A4-C4D2-E9B2526373EC">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-04 03:24:05 UTC</createdTime>
+<ownerDesignName>TechStore</ownerDesignName>
+<engineerTo>
+<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha" id="1F5A6E05-1ACD-607F-8199-D654E20C0F85">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-04 03:24:28 UTC</createdTime>
+<ownerDesignName>TechStore</ownerDesignName>
+<engineerTo>
+<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_cliente" id="A87534F8-724B-6329-18AB-649E9D5523A5">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-04 03:28:52 UTC</createdTime>
+<generatorID>82E78F93-1582-ED64-2569-D6D72DFE065C</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<engineerTo>
+<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+</engineerTo>
+<referedAttribute>5AACECC5-7ED0-E3E6-174B-B1F9385EACD1</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="9F148849-2A73-E6A8-F012-609307BFD1D9" name="PEDIDO PK">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-04 03:24:26 UTC</createdTime>
+<ownerDesignName>TechStore</ownerDesignName>
+<engineerTo>
+<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>F7A051E4-3422-69A4-C4D2-E9B2526373EC</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,59 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="FBA86584-90C0-D0E6-D86C-C26840A8F861" name="CATEGORIA">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-04 03:25:07 UTC</createdTime>
+<ownerDesignName>TechStore</ownerDesignName>
+<engineerTo>
+<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_categoria" id="7A28E5AE-A26C-14F6-FB90-D2FA2C9A60D0">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-04 03:25:23 UTC</createdTime>
+<ownerDesignName>TechStore</ownerDesignName>
+<engineerTo>
+<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="61C91B52-E107-837E-222A-E8F33CBF7DFE">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-04 03:25:43 UTC</createdTime>
+<ownerDesignName>TechStore</ownerDesignName>
+<engineerTo>
+<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="43D48ACA-8698-58AE-E6A9-2B30F72CD1ED" name="CATEGORIA PK">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-04 03:25:41 UTC</createdTime>
+<ownerDesignName>TechStore</ownerDesignName>
+<engineerTo>
+<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>7A28E5AE-A26C-14F6-FB90-D2FA2C9A60D0</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

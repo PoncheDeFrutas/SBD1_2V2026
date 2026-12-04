@@ -1,7 +1,7 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="193D6D54-BFD2-9277-96DC-55285C9E36B5" mainViewID="ABAA2C18-A4C8-CED2-58E7-326005914EBF">
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="DB021669-BC0E-C27A-A144-09047D914FED" mainViewID="DCBD1BA2-71AF-79D8-172E-F951F39964E1">
 <createdBy>Josue</createdBy>
-<createdTime>2026-12-03 21:40:05 UTC</createdTime>
+<createdTime>2026-12-04 03:20:56 UTC</createdTime>
 <ownerDesignName>TechStore</ownerDesignName>
 <shouldBeOpen>false</shouldBeOpen>
 </LogicalDesign>

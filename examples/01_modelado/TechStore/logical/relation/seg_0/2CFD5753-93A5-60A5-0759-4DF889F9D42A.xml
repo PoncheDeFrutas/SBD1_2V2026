@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="CATEGORIA_PRODUCTO" directorySegmentName="seg_0" id="2CFD5753-93A5-60A5-0759-4DF889F9D42A">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-04 03:30:08 UTC</createdTime>
+<ownerDesignName>TechStore</ownerDesignName>
+<engineerTo>
+<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+</engineerTo>
+<sourcePk>43D48ACA-8698-58AE-E6A9-2B30F72CD1ED</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>clasifica</nameOnSource>
+<nameOnTarget>pertenece a</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>FBA86584-90C0-D0E6-D86C-C26840A8F861</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>ADF796F3-9A5F-953D-2624-398CA9A8DDC3</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
