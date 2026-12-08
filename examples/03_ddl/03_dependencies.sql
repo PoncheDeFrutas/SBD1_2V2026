@@ -1,7 +1,5 @@
 -- SBD1
--- DDL 03 | 
-
--- Creación de Tablas con Dependencias en Oracle
+-- DDL 03 | Creación de Tablas con Dependencias en Oracle
 
 -- ERROR: ORA-00942: tabla o vista a una no existe
 CREATE TABLE producto_dep_demo (

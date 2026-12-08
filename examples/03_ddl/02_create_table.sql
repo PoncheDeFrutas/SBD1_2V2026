@@ -14,4 +14,4 @@ CREATE TABLE categoria_demo (
 DESCRIBE categoria_demo; 
 
 -- Mostrar los datos de la tabla
-SELECT * FROM categoria_demo; --
+SELECT * FROM categoria_demo;

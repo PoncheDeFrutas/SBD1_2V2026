@@ -42,7 +42,7 @@ FROM tipos_demo;
 INSERT INTO tipos_demo (
     id, texto_variable, texto_fijo
 ) VALUES (
-    1, 'Ana', 'Ana'
+    2, 'Ana', 'Ana'
 );  COMMIT;
 
 
