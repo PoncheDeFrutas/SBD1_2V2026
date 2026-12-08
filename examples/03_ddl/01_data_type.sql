@@ -38,6 +38,13 @@ SELECT TO_CHAR(fecha,'YYYY-MM-DD HH24:MI:SS') AS fecha,
        DBMS_LOB.GETLENGTH(archivo) AS bytes_blob
 FROM tipos_demo;
 
+-- Insert Basico
+INSERT INTO tipos_demo (
+    id, texto_variable, texto_fijo
+) VALUES (
+    1, 'Ana', 'Ana'
+);  COMMIT;
+
 
 -- Pruebas de Errores
 -- ORA-12899: 7 caracteres exceden VARCHAR2(6 CHAR).
