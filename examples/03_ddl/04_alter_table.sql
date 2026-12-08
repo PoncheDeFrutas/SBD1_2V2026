@@ -1,5 +1,5 @@
 -- SBD1
--- DDL 04 |
+-- DDL 04 | Alteración de Tablas en Oracle
 
 CREATE TABLE contacto_demo (
     id_contacto NUMBER(6,0) PRIMARY KEY,
