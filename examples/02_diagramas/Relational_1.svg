@@ -1,5 +1,5 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1"  width="1161" height="404">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1"  width="1101" height="373">
 <defs id="dmw_defs" >
 <svg id="fk_sym" viewBox="0 0 48.665 48.665" style="enable-background:new 0 0 48.665 48.665;" >
 <g>
@@ -26,72 +26,72 @@
 <rect x="0" y="0" width="166" height="95" />
 </clipPath>
 <clipPath clipPathUnits="userSpaceOnUse" id="clipPath5_0_">
-<rect x="0" y="0" width="248" height="110" />
+<rect x="0" y="0" width="286" height="110" />
 </clipPath>
 <clipPath clipPathUnits="userSpaceOnUse" id="clipPath3_0_">
-<rect x="0" y="0" width="311" height="93" />
+<rect x="0" y="0" width="300" height="93" />
 </clipPath>
 <clipPath clipPathUnits="userSpaceOnUse" id="clipPath1_0_">
-<rect x="0" y="0" width="229" height="92" />
+<rect x="0" y="0" width="177" height="77" />
 </clipPath>
 <clipPath clipPathUnits="userSpaceOnUse" id="clipPath2_0_">
-<rect x="0" y="0" width="194" height="113" />
+<rect x="0" y="0" width="215" height="117" />
 </clipPath>
 <clipPath clipPathUnits="userSpaceOnUse" id="clipPath4_0_">
-<rect x="0" y="0" width="255" height="108" />
+<rect x="0" y="0" width="357" height="128" />
 </clipPath>
 </defs>
 <g stroke-linecap="butt" >
-<path stroke="rgb(0,0,0)" fill="none" stroke-opacity="1.0"  stroke-width="1" d="M157 149 L157 294" />
-<polygon stroke="rgb(0,0,0)" stroke-dasharray="none" points="157 149 160 155 154 155" fill="rgb(0,0,0)" stroke-width="1" stroke-opacity="1.0"  />
-<path stroke-dasharray="none" d="M151.0 294.0 L157.0 282.0 L163.0 294.0 M151.0 281.4000005722046 L163.0 281.4000005722046" fill="white" stroke-width="1" stroke-opacity="1.0" stroke="rgb(0,0,0)" />
+<path stroke="rgb(0,0,0)" fill="none" stroke-opacity="1.0"  stroke-width="1" d="M167 153 L167 267" />
+<polygon stroke="rgb(0,0,0)" stroke-dasharray="none" points="167 153 170 159 164 159" fill="rgb(0,0,0)" stroke-width="1" stroke-opacity="1.0"  />
+<path stroke-dasharray="none" d="M161.0 267.0 L167.0 255.0 L173.0 267.0 M161.0 254.4000005722046 L173.0 254.4000005722046" fill="white" stroke-width="1" stroke-opacity="1.0" stroke="rgb(0,0,0)" />
 </g>
 <g >
-<text x="63" y="218" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
+<text x="73" y="207" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
  CLIENTE_TELEFONO_CLIENTE_FK
 </text>
 </g>
 <g stroke-linecap="butt" >
-<path stroke="rgb(0,0,0)" fill="none" stroke-opacity="1.0"  stroke-width="1" d="M642 355 L954 355" />
-<polygon stroke="rgb(0,0,0)" stroke-dasharray="none" points="642 355 648 352 648 358" fill="rgb(0,0,0)" stroke-width="1" stroke-opacity="1.0"  />
-<path stroke-dasharray="none" d="M954.0 361.0 L942.0 355.0 L954.0 349.0 M941.4000005722046 361.0 L941.4000005722046 349.0" fill="white" stroke-width="1" stroke-opacity="1.0" stroke="rgb(0,0,0)" />
+<path stroke="rgb(0,0,0)" fill="none" stroke-opacity="1.0"  stroke-width="1" d="M575 331 L793 331" />
+<polygon stroke="rgb(0,0,0)" stroke-dasharray="none" points="575 331 581 328 581 334" fill="rgb(0,0,0)" stroke-width="1" stroke-opacity="1.0"  />
+<path stroke-dasharray="none" d="M793.0 337.0 L781.0 331.0 L793.0 325.0 M780.4000005722046 337.0 L780.4000005722046 325.0" fill="white" stroke-width="1" stroke-opacity="1.0" stroke="rgb(0,0,0)" />
 </g>
 <g >
-<text x="719" y="352" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
+<text x="605" y="328" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
  PRODUCTO_CATEGORIA_FK
 </text>
 </g>
 <g stroke-linecap="butt" >
-<path stroke="rgb(0,0,0)" fill="none" stroke-opacity="1.0"  stroke-width="1" d="M239 100 L435 100" />
-<polygon stroke="rgb(0,0,0)" stroke-dasharray="none" points="239 100 245 97 245 103" fill="rgb(0,0,0)" stroke-width="1" stroke-opacity="1.0"  />
-<path stroke-dasharray="none" d="M435.0 106.0 L423.0 100.0 L435.0 94.0 M422.4000005722046 106.0 L422.4000005722046 94.0" fill="white" stroke-width="1" stroke-opacity="1.0" stroke="rgb(0,0,0)" />
+<path stroke="rgb(0,0,0)" fill="none" stroke-opacity="1.0"  stroke-width="1" d="M260 105 L382 105" />
+<polygon stroke="rgb(0,0,0)" stroke-dasharray="none" points="260 105 266 102 266 108" fill="rgb(0,0,0)" stroke-width="1" stroke-opacity="1.0"  />
+<path stroke-dasharray="none" d="M382.0 111.0 L370.0 105.0 L382.0 99.0 M369.4000005722046 111.0 L369.4000005722046 99.0" fill="white" stroke-width="1" stroke-opacity="1.0" stroke="rgb(0,0,0)" />
 </g>
 <g >
-<text x="276" y="97" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
+<text x="260" y="102" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
  PEDIDO_CLIENTE_FK
 </text>
 </g>
 <g stroke-linecap="butt" >
-<path stroke="rgb(0,0,0)" fill="none" stroke-opacity="1.0"  stroke-width="1" d="M683 112 L906 112" />
-<polygon stroke="rgb(0,0,0)" stroke-dasharray="none" points="683 112 689 109 689 115" fill="rgb(0,0,0)" stroke-width="1" stroke-opacity="1.0"  />
-<path stroke-dasharray="none" d="M906.0 118.0 L894.0 112.0 L906.0 106.0 M893.4000005722046 118.0 L893.4000005722046 106.0" fill="white" stroke-width="1" stroke-opacity="1.0" stroke="rgb(0,0,0)" />
+<path stroke="rgb(0,0,0)" fill="none" stroke-opacity="1.0"  stroke-width="1" d="M668 112 L744 112" />
+<polygon stroke="rgb(0,0,0)" stroke-dasharray="none" points="668 112 674 109 674 115" fill="rgb(0,0,0)" stroke-width="1" stroke-opacity="1.0"  />
+<path stroke-dasharray="none" d="M744.0 118.0 L732.0 112.0 L744.0 106.0 M731.4000005722046 118.0 L731.4000005722046 106.0" fill="white" stroke-width="1" stroke-opacity="1.0" stroke="rgb(0,0,0)" />
 </g>
 <g >
-<text x="710" y="109" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
+<text x="621" y="109" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
  DETALLE_PEDIDO_PEDIDO_FK
 </text>
 </g>
 <g stroke-linecap="butt" >
-<path stroke="rgb(0,0,0)" fill="none" stroke-opacity="1.0"  stroke-width="1" d="M1037 304 L1037 171" />
-<polygon stroke="rgb(0,0,0)" stroke-dasharray="none" points="1037 304 1034 298 1040 298" fill="rgb(0,0,0)" stroke-width="1" stroke-opacity="1.0"  />
-<path stroke-dasharray="none" d="M1043.0 171.0 L1037.0 183.0 L1031.0 171.0 M1043.0 183.5999994277954 L1031.0 183.5999994277954" fill="white" stroke-width="1" stroke-opacity="1.0" stroke="rgb(0,0,0)" />
+<path stroke="rgb(0,0,0)" fill="none" stroke-opacity="1.0"  stroke-width="1" d="M876 278 L876 183" />
+<polygon stroke="rgb(0,0,0)" stroke-dasharray="none" points="876 278 873 272 879 272" fill="rgb(0,0,0)" stroke-width="1" stroke-opacity="1.0"  />
+<path stroke-dasharray="none" d="M882.0 183.0 L876.0 195.0 L870.0 183.0 M882.0 195.5999994277954 L870.0 195.5999994277954" fill="white" stroke-width="1" stroke-opacity="1.0" stroke="rgb(0,0,0)" />
 </g>
 <g >
-<text x="943" y="234" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
+<text x="782" y="227" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
  DETALLE_PEDIDO_PRODUCTO_FK
 </text>
 </g>
-<g  fill="rgb(255,255,180)" stroke="rgb(0,0,255)" fill-opacity="1.0" stroke-opacity="1.0" clip-path="url(#clipPath6_0_)" transform="translate(954,304)" >
+<g  fill="rgb(255,255,180)" stroke="rgb(0,0,255)" fill-opacity="1.0" stroke-opacity="1.0" clip-path="url(#clipPath6_0_)" transform="translate(793,278)" >
 <rect x="0" y="0" width="165" height="94" />
 <text id="2C0A0438-42D1B29D5CC8" x="55" y="14" fill="rgb(0,0,255)" font-weight="bold"  fill-opacity="1.0" font-size="10" stroke="none">
 PRODUCTO
@@ -142,12 +142,12 @@ PRODUCTO_CATEGORIA_FK (CATEGORIA_id_categoria)
 </text></a>
 <polygon points="158,91 154,83 162,83" stroke-dasharray="none" stroke="rgb(0,0,255)" fill="rgb(0,0,255)" stroke-width="1" />
 </g>
-<g  fill="rgb(255,255,180)" stroke="rgb(0,0,255)" fill-opacity="1.0" stroke-opacity="1.0" clip-path="url(#clipPath5_0_)" transform="translate(435,52)" >
-<rect x="0" y="0" width="247" height="109" />
-<text id="385FC96D-C48301C908B8" x="104" y="14" fill="rgb(0,0,255)" font-weight="bold"  fill-opacity="1.0" font-size="10" stroke="none">
+<g  fill="rgb(255,255,180)" stroke="rgb(0,0,255)" fill-opacity="1.0" stroke-opacity="1.0" clip-path="url(#clipPath5_0_)" transform="translate(382,57)" >
+<rect x="0" y="0" width="285" height="109" />
+<text id="385FC96D-C48301C908B8" x="123" y="14" fill="rgb(0,0,255)" font-weight="bold"  fill-opacity="1.0" font-size="10" stroke="none">
 PEDIDO
 </text>
-<line x1="0" y1="18" x2="246" y2="18" fill="none" stroke="rgb(0,0,255)"/>
+<line x1="0" y1="18" x2="284" y2="18" fill="none" stroke="rgb(0,0,255)"/>
 <text x="16" y="32" fill="rgb(255,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
 *
 </text>
@@ -181,23 +181,23 @@ CLIENTE_id_cliente
 <text x="144" y="60" fill="rgb(0,128,0)" fill-opacity="1.0" font-size="10" stroke="none">
 VARCHAR2 (10 CHAR)
 </text>
-<line x1="0" y1="66" x2="246" y2="66" fill="none" stroke="rgb(0,0,255)"/>
+<line x1="0" y1="66" x2="284" y2="66" fill="none" stroke="rgb(0,0,255)"/>
 <use xlink:href="#pk_sym" x="4" y="73" width="8" height="8" fill-opacity="1.0"/>
 <text x="16" y="80" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
 PEDIDO_PK (id_pedido)
 </text>
-<line x1="0" y1="86" x2="246" y2="86" fill="none" stroke="rgb(0,0,255)"/>
+<line x1="0" y1="86" x2="284" y2="86" fill="none" stroke="rgb(0,0,255)"/>
 <use xlink:href="#fk_sym" x="4" y="93" width="8" height="8" fill-opacity="1.0"/><a xlink:href="#E79E8E48-EC38F7C8E004" >
 <text x="16" y="100" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
 PEDIDO_CLIENTE_FK (CLIENTE_id_cliente)
 </text></a>
 </g>
-<g  fill="rgb(255,255,180)" stroke="rgb(0,0,255)" fill-opacity="1.0" stroke-opacity="1.0" clip-path="url(#clipPath1_0_)" transform="translate(413,312)" >
-<rect x="0" y="0" width="228" height="91" />
-<text id="8A37C633-8734E910D6D9" x="85" y="14" fill="rgb(0,0,255)" font-weight="bold"  fill-opacity="1.0" font-size="10" stroke="none">
+<g  fill="rgb(255,255,180)" stroke="rgb(0,0,255)" fill-opacity="1.0" stroke-opacity="1.0" clip-path="url(#clipPath1_0_)" transform="translate(398,293)" >
+<rect x="0" y="0" width="176" height="76" />
+<text id="8A37C633-8734E910D6D9" x="59" y="14" fill="rgb(0,0,255)" font-weight="bold"  fill-opacity="1.0" font-size="10" stroke="none">
 CATEGORIA
 </text>
-<line x1="0" y1="18" x2="227" y2="18" fill="none" stroke="rgb(0,0,255)"/>
+<line x1="0" y1="18" x2="175" y2="18" fill="none" stroke="rgb(0,0,255)"/>
 <text x="16" y="32" fill="rgb(255,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
 *
 </text>
@@ -219,18 +219,18 @@ nombre
 <text x="106" y="46" fill="rgb(0,128,0)" fill-opacity="1.0" font-size="10" stroke="none">
 VARCHAR2 (100 CHAR)
 </text>
-<line x1="0" y1="52" x2="227" y2="52" fill="none" stroke="rgb(0,0,255)"/>
+<line x1="0" y1="52" x2="175" y2="52" fill="none" stroke="rgb(0,0,255)"/>
 <use xlink:href="#pk_sym" x="4" y="59" width="8" height="8" fill-opacity="1.0"/>
 <text x="16" y="66" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
 CATEGORIA_PK (id_categoria)
 </text>
 </g>
 <g  fill="rgb(255,255,180)" stroke="rgb(0,0,255)" fill-opacity="1.0" stroke-opacity="1.0" clip-path="url(#clipPath2_0_)" transform="translate(45,36)" >
-<rect x="0" y="0" width="193" height="112" />
-<text id="E79E8E48-EC38F7C8E004" x="76" y="14" fill="rgb(0,0,255)" font-weight="bold"  fill-opacity="1.0" font-size="10" stroke="none">
+<rect x="0" y="0" width="214" height="116" />
+<text id="E79E8E48-EC38F7C8E004" x="86" y="14" fill="rgb(0,0,255)" font-weight="bold"  fill-opacity="1.0" font-size="10" stroke="none">
 CLIENTE
 </text>
-<line x1="0" y1="18" x2="192" y2="18" fill="none" stroke="rgb(0,0,255)"/>
+<line x1="0" y1="18" x2="213" y2="18" fill="none" stroke="rgb(0,0,255)"/>
 <text x="16" y="32" fill="rgb(255,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
 *
 </text>
@@ -279,18 +279,18 @@ zona
 <text x="94" y="88" fill="rgb(0,128,0)" fill-opacity="1.0" font-size="10" stroke="none">
 VARCHAR2 (20 CHAR)
 </text>
-<line x1="0" y1="94" x2="192" y2="94" fill="none" stroke="rgb(0,0,255)"/>
+<line x1="0" y1="94" x2="213" y2="94" fill="none" stroke="rgb(0,0,255)"/>
 <use xlink:href="#pk_sym" x="4" y="101" width="8" height="8" fill-opacity="1.0"/>
 <text x="16" y="108" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
 CLIENTE_PK (id_cliente)
 </text>
 </g>
-<g  fill="rgb(255,255,180)" stroke="rgb(0,0,255)" fill-opacity="1.0" stroke-opacity="1.0" clip-path="url(#clipPath4_0_)" transform="translate(906,63)" >
-<rect x="0" y="0" width="254" height="107" />
-<text id="FE8384CC-B93A9EB7BE00" x="82" y="14" fill="rgb(0,0,255)" font-weight="bold"  fill-opacity="1.0" font-size="10" stroke="none">
+<g  fill="rgb(255,255,180)" stroke="rgb(0,0,255)" fill-opacity="1.0" stroke-opacity="1.0" clip-path="url(#clipPath4_0_)" transform="translate(744,55)" >
+<rect x="0" y="0" width="356" height="127" />
+<text id="FE8384CC-B93A9EB7BE00" x="133" y="14" fill="rgb(0,0,255)" font-weight="bold"  fill-opacity="1.0" font-size="10" stroke="none">
 DETALLE_PEDIDO
 </text>
-<line x1="0" y1="18" x2="253" y2="18" fill="none" stroke="rgb(0,0,255)"/>
+<line x1="0" y1="18" x2="355" y2="18" fill="none" stroke="rgb(0,0,255)"/>
 <text x="16" y="32" fill="rgb(255,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
 *
 </text>
@@ -333,24 +333,27 @@ PRODUCTO_id_producto
 <text x="167" y="74" fill="rgb(0,128,0)" fill-opacity="1.0" font-size="10" stroke="none">
 VARCHAR2 (10 CHAR)
 </text>
-<line x1="0" y1="80" x2="253" y2="80" fill="none" stroke="rgb(0,0,255)"/>
+<line x1="0" y1="80" x2="355" y2="80" fill="none" stroke="rgb(0,0,255)"/>
 <use xlink:href="#pk_sym" x="4" y="87" width="8" height="8" fill-opacity="1.0"/>
 <text x="16" y="94" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
 DETALLE_PEDIDO_PK (PEDIDO_id_pedido, PRODUCTO_id_producto)
 </text>
-<line x1="0" y1="100" x2="253" y2="100" fill="none" stroke="rgb(0,0,255)"/>
+<line x1="0" y1="100" x2="355" y2="100" fill="none" stroke="rgb(0,0,255)"/>
 <use xlink:href="#fk_sym" x="4" y="107" width="8" height="8" fill-opacity="1.0"/><a xlink:href="#385FC96D-C48301C908B8" >
 <text x="16" y="114" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
 DETALLE_PEDIDO_PEDIDO_FK (PEDIDO_id_pedido)
 </text></a>
-<polygon points="247,104 243,96 251,96" stroke-dasharray="none" stroke="rgb(0,0,255)" fill="rgb(0,0,255)" stroke-width="1" />
+<use xlink:href="#fk_sym" x="4" y="121" width="8" height="8" fill-opacity="1.0"/><a xlink:href="#2C0A0438-42D1B29D5CC8" >
+<text x="16" y="128" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
+DETALLE_PEDIDO_PRODUCTO_FK (PRODUCTO_id_producto)
+</text></a>
 </g>
-<g  fill="rgb(255,255,180)" stroke="rgb(0,0,255)" fill-opacity="1.0" stroke-opacity="1.0" clip-path="url(#clipPath3_0_)" transform="translate(27,294)" >
-<rect x="0" y="0" width="310" height="92" />
-<text id="889D6852-2FFE6BADF341" x="104" y="14" fill="rgb(0,0,255)" font-weight="bold"  fill-opacity="1.0" font-size="10" stroke="none">
+<g  fill="rgb(255,255,180)" stroke="rgb(0,0,255)" fill-opacity="1.0" stroke-opacity="1.0" clip-path="url(#clipPath3_0_)" transform="translate(36,267)" >
+<rect x="0" y="0" width="299" height="92" />
+<text id="889D6852-2FFE6BADF341" x="99" y="14" fill="rgb(0,0,255)" font-weight="bold"  fill-opacity="1.0" font-size="10" stroke="none">
 CLIENTE_TELEFONO
 </text>
-<line x1="0" y1="18" x2="309" y2="18" fill="none" stroke="rgb(0,0,255)"/>
+<line x1="0" y1="18" x2="298" y2="18" fill="none" stroke="rgb(0,0,255)"/>
 <text x="16" y="32" fill="rgb(255,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
 *
 </text>
@@ -375,12 +378,12 @@ CLIENTE_id_cliente
 <text x="144" y="46" fill="rgb(0,128,0)" fill-opacity="1.0" font-size="10" stroke="none">
 VARCHAR2 (10 CHAR)
 </text>
-<line x1="0" y1="52" x2="309" y2="52" fill="none" stroke="rgb(0,0,255)"/>
+<line x1="0" y1="52" x2="298" y2="52" fill="none" stroke="rgb(0,0,255)"/>
 <use xlink:href="#pk_sym" x="4" y="59" width="8" height="8" fill-opacity="1.0"/>
 <text x="16" y="66" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
 CLIENTE_TELEFONO_PK (telefono, CLIENTE_id_cliente)
 </text>
-<line x1="0" y1="72" x2="309" y2="72" fill="none" stroke="rgb(0,0,255)"/>
+<line x1="0" y1="72" x2="298" y2="72" fill="none" stroke="rgb(0,0,255)"/>
 <use xlink:href="#fk_sym" x="4" y="79" width="8" height="8" fill-opacity="1.0"/><a xlink:href="#E79E8E48-EC38F7C8E004" >
 <text x="16" y="86" fill="rgb(0,0,0)" fill-opacity="1.0" font-size="10" stroke="none">
 CLIENTE_TELEFONO_CLIENTE_FK (CLIENTE_id_cliente)
