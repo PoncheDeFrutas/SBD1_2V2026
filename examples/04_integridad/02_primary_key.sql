@@ -43,5 +43,5 @@ INSERT INTO detalle_pedido (id_pedido, id_producto, cantidad, precio_venta)
 SELECT * FROM detalle_pedido WHERE id_pedido = 'P-001' AND id_producto = 'PR-01';
 
 
--- Conservar los datos iniciales; deshacer los casos positivos temporales
+-- Conservar los datos iniciales
 ROLLBACK TO prueba_pk;
