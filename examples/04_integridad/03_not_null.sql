@@ -25,7 +25,7 @@ INSERT INTO categoria (id_categoria, nombre_categoria)
 INSERT INTO categoria (id_categoria) VALUES ('CAT-04');
 
 
--- Verificar que no se insertó el registro nulo.
+-- Verificar que no se insertó el registro nulo
 SELECT COUNT(*) AS total FROM categoria WHERE id_categoria = 'CAT-04';
 
 -- Conservar los datos iniciales
