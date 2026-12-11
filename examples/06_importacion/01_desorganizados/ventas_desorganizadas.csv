@@ -1,0 +1,14 @@
+id_pedido,fecha,id_cliente,nombre_cliente,correo,calle,zona,telefono_1,telefono_2,id_producto,nombre_producto,id_categoria,nombre_categoria,cantidad,precio_venta
+PED04,2026-12-04,CLI04,Carlos Ruiz,carlos@example.com,10a calle 3-18,Zona 12,5550-0401,5550-0402,PRO03,SSD 1 TB,CAT02,Almacenamiento,2,540.00
+PED04,2026-12-04,CLI04,Carlos Ruiz,carlos@example.com,10a calle 3-18,Zona 12,5550-0401,5550-0402,PRO06,Monitor 27 pulgadas,CAT03,Monitores,1,1450.00
+PED02,2026-12-02,CLI02,Luis Pérez,luis@example.com,2a calle 4-15,Zona 7,5550-0201,,PRO03,SSD 1 TB,CAT02,Almacenamiento,1,550.00
+PED05,2026-12-05,CLI01,Ana López,ana@example.com,6a avenida 10-20,Zona 1,5550-0101,5550-0102,PRO04,Memoria USB 64 GB,CAT02,Almacenamiento,2,60.00
+PED01,2026-12-01,CLI01,Ana López,ana@example.com,6a avenida 10-20,Zona 1,5550-0101,5550-0102,PRO01,Teclado mecánico,CAT01,Periféricos,1,350.00
+PED03,2026-12-03,CLI03,María Díaz,maria@example.com,4a avenida 8-12,Zona 11,5550-0301,,PRO02,Mouse inalámbrico,CAT01,Periféricos,-1,120.00
+PED06,2026-12-06,CLI02,Luis Pérez,luis@example.com,2a calle 4-15,Zona 7,5550-0201,,PRO02,Mouse inalámbrico,CAT01,Periféricos,1,130.00
+PED05,2026-12-05,CLI01,Ana López,ana@example.com,6a avenida 10-20,Zona 1,5550-0101,5550-0102,PRO01,Teclado mecánico,CAT01,Periféricos,1,340.00
+PED02,2026-12-02,CLI02,Luis Pérez,luis@example.com,2a calle 4-15,Zona 7,5550-0201,,PRO04,Memoria USB 64 GB,CAT02,Almacenamiento,3,65.00
+PED03,2026-12-03,CLI03,María Díaz,maria@example.com,4a avenida 8-12,Zona 11,5550-0301,,PRO05,Monitor 24 pulgadas,CAT03,Monitores,1,950.00
+PED01,2026-12-01,CLI01,Ana López,ana@example.com,6a avenida 10-20,Zona 1,5550-0101,5550-0102,PRO01,Teclado mecánico,CAT01,Periféricos,1,350.00
+PED01,2026-12-01, cli01 ,Ana López, ANA@EXAMPLE.COM ,6a avenida 10-20,Zona 1,5550-0101,5550-0102,PRO02,Mouse inalámbrico,CAT01, Periféricos ,2,125.50
+PED06,2026-12-06,CLI02,Luis Pérez,luis@example.com,2a calle 4-15,Zona 7,5550-0201,,PRO05,Monitor 24 pulgadas,CAT03,Monitores,1,925.00
