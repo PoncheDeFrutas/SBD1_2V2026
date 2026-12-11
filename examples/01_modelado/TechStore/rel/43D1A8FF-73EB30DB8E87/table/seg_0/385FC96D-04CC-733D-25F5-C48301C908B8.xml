@@ -1,0 +1,76 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="385FC96D-04CC-733D-25F5-C48301C908B8" name="PEDIDO">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-08 18:07:05 UTC</createdTime>
+<generatorID>842B6217-392E-093A-E457-06FFB97B5B02</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_pedido" id="4D3510FB-21F2-9FAD-E582-4711E642F9B3">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-08 18:07:05 UTC</createdTime>
+<generatorID>F7A051E4-3422-69A4-C4D2-E9B2526373EC</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha" id="C641CFD9-20E4-FCE9-040C-62C71D12AE1D">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-08 18:07:05 UTC</createdTime>
+<generatorID>1F5A6E05-1ACD-607F-8199-D654E20C0F85</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CLIENTE_id_cliente" id="5B70241B-3901-92F2-BD9A-713A4EF7D99B">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-08 18:07:05 UTC</createdTime>
+<generatorID>A87534F8-724B-6329-18AB-649E9D5523A5</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5540A0D7-9327-05DD-7CCC-DB4BFCAB23D3" referredColumn="BA07EB6D-CC41-7128-0C52-2D449E14EDE0"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="CEBABF9B-2D03-4FAD-A7CF-5F15E58B74A1" name="PEDIDO_PK">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-08 18:07:05 UTC</createdTime>
+<generatorID>9F148849-2A73-E6A8-F012-609307BFD1D9</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4D3510FB-21F2-9FAD-E582-4711E642F9B3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1D5C8B20-2FEC-0267-4BB9-FF7AFF8225BA" name="PEDIDO_CLIENTE_FK">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-08 18:07:05 UTC</createdTime>
+<generatorID>82E78F93-1582-ED64-2569-D6D72DFE065C</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5B70241B-3901-92F2-BD9A-713A4EF7D99B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

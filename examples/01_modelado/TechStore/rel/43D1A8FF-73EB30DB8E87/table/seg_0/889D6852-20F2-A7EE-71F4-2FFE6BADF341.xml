@@ -1,0 +1,66 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="889D6852-20F2-A7EE-71F4-2FFE6BADF341" name="CLIENTE_TELEFONO">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-08 21:15:07 UTC</createdTime>
+<generatorID>73E4D10D-1C4F-C2A6-1BED-73A1E4C2A0D9</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="telefono" id="26E0FD03-1F1F-EEEB-030D-057BE6BA4200">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-08 21:15:07 UTC</createdTime>
+<generatorID>5554C170-C051-5592-571F-27D9F516B88E</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CLIENTE_id_cliente" id="3A90A8D2-CA25-1571-B74D-F0691686486D">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-08 21:15:07 UTC</createdTime>
+<generatorID>75022524-66F7-72DF-1077-AD3C2D1A50A7</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="44CCE23C-D865-AA6A-CB33-72C0749C4913" referredColumn="BA07EB6D-CC41-7128-0C52-2D449E14EDE0"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="97525646-84CC-B905-A19F-350FCD281D60" name="CLIENTE_TELEFONO_PK">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-08 21:15:07 UTC</createdTime>
+<generatorID>B01D1B98-61B5-DC5B-844B-44B3526639BF</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="26E0FD03-1F1F-EEEB-030D-057BE6BA4200"/>
+<colUsage columnID="3A90A8D2-CA25-1571-B74D-F0691686486D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1C7D687D-7F59-68A7-0E9D-877AEC0CAA48" name="CLIENTE_TELEFONO_CLIENTE_FK">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-08 21:15:07 UTC</createdTime>
+<generatorID>003572B9-32E7-859C-ACBE-CAF481741714</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3A90A8D2-CA25-1571-B74D-F0691686486D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

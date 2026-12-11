@@ -1,0 +1,50 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8A37C633-B894-607B-751C-8734E910D6D9" name="CATEGORIA">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-08 18:07:05 UTC</createdTime>
+<generatorID>FBA86584-90C0-D0E6-D86C-C26840A8F861</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_categoria" id="CB2665A7-D5A0-D7A3-97A6-8F0B881407B0">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-08 18:07:05 UTC</createdTime>
+<generatorID>7A28E5AE-A26C-14F6-FB90-D2FA2C9A60D0</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="5FFF61A4-9E1E-1BDB-A27C-51FCFB536BEF">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-08 18:07:05 UTC</createdTime>
+<generatorID>61C91B52-E107-837E-222A-E8F33CBF7DFE</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E975F663-E711-14F6-7982-4B9D1F41013E" name="CATEGORIA_PK">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-08 18:07:05 UTC</createdTime>
+<generatorID>43D48ACA-8698-58AE-E6A9-2B30F72CD1ED</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CB2665A7-D5A0-D7A3-97A6-8F0B881407B0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
