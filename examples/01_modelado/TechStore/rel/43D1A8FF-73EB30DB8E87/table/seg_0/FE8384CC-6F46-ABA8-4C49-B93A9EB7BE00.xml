@@ -13,10 +13,15 @@
 <createdTime>2026-12-08 18:07:05 UTC</createdTime>
 <generatorID>61BBDB49-109F-CB60-491E-25961C050CBD</generatorID>
 <ownerDesignName>TechStore</ownerDesignName>
+<constraintName>ck_cantidad_detalle_pedido</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>10</dataTypePrecision>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="cantidad &gt; 0
+"/>
+</checkConstraint>
 <ownDataTypeParameters>,10,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
@@ -25,11 +30,15 @@
 <createdTime>2026-12-08 18:07:05 UTC</createdTime>
 <generatorID>4129163B-5B9F-BCAD-8F03-4959CF99C787</generatorID>
 <ownerDesignName>TechStore</ownerDesignName>
+<constraintName>ck_precio_detalle_pedido</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>10</dataTypePrecision>
 <dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="precio_venta &gt; 0"/>
+</checkConstraint>
 <ownDataTypeParameters>,10,2</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>

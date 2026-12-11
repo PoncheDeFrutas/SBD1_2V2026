@@ -82,5 +82,16 @@
 <colUsage columnID="BA07EB6D-CC41-7128-0C52-2D449E14EDE0"/>
 </indexColumnUsage>
 </ind_PK_UK>
+<ind_PK_UK id="26B63376-AFEA-1D5A-F09C-BA83BB86B3BD" name="CLIENTE_correo_UN">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-11 17:47:57 UTC</createdTime>
+<generatorID>9107D77A-8BF5-2322-645C-C8D2FA325E31</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B3A09B62-9F75-CD25-801F-3C009E8BBB20"/>
+</indexColumnUsage>
+</ind_PK_UK>
 </indexes>
 </Table>

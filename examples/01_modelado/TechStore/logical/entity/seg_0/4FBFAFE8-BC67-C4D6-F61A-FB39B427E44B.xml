@@ -95,5 +95,17 @@
 <attributeRef>5AACECC5-7ED0-E3E6-174B-B1F9385EACD1</attributeRef>
 </usedAttributes>
 </identifier>
+<identifier id="9107D77A-8BF5-2322-645C-C8D2FA325E31" name="uq_correo_cliente">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-11 17:47:16 UTC</createdTime>
+<ownerDesignName>TechStore</ownerDesignName>
+<engineerTo>
+<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+</engineerTo>
+<newElementsIDs>52462E30-5FEF-9F0F-E855-DCC9963BE65F</newElementsIDs>
+<usedAttributes>
+<attributeRef>52462E30-5FEF-9F0F-E855-DCC9963BE65F</attributeRef>
+</usedAttributes>
+</identifier>
 </identifiers>
 </Entity>

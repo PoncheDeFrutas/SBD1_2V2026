@@ -22,10 +22,15 @@
 <engineerTo>
 <item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
 </engineerTo>
+<constraintName>ck_cantidad_detalle_pedido</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>10</dataTypePrecision>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="cantidad &gt; 0
+"/>
+</checkConstraint>
 <ownDataTypeParameters>,10,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="precio_venta" id="4129163B-5B9F-BCAD-8F03-4959CF99C787">
@@ -35,11 +40,15 @@
 <engineerTo>
 <item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
 </engineerTo>
+<constraintName>ck_precio_detalle_pedido</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>10</dataTypePrecision>
 <dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="precio_venta &gt; 0"/>
+</checkConstraint>
 <ownDataTypeParameters>,10,2</ownDataTypeParameters>
 </Attribute>
 <Attribute name="id_pedido" id="454E244E-549A-7CBD-773F-B41800E2A34E">
@@ -78,8 +87,9 @@
 <createdBy>Josue</createdBy>
 <createdTime>2026-12-04 03:31:58 UTC</createdTime>
 <ownerDesignName>TechStore</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+<item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>
