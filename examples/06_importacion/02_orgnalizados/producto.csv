@@ -1,0 +1,7 @@
+id_producto,nombre,CATEGORIA_id_categoria
+PRO01,Teclado mecánico,CAT01
+PRO02,Mouse inalámbrico,CAT01
+PRO03,SSD 1 TB,CAT02
+PRO04,Memoria USB 64 GB,CAT02
+PRO05,Monitor 24 pulgadas,CAT03
+PRO06,Monitor 27 pulgadas,CAT03

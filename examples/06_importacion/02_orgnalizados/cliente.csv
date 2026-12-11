@@ -1,0 +1,5 @@
+id_cliente,nombre,correo,calle,zona
+CLI01,Ana López,ana@example.com,6a avenida 10-20,Zona 1
+CLI02,Luis Pérez,luis@example.com,2a calle 4-15,Zona 7
+CLI03,María Díaz,maria@example.com,4a avenida 8-12,Zona 11
+CLI04,Carlos Ruiz,carlos@example.com,10a calle 3-18,Zona 12
