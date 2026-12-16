@@ -1,5 +1,6 @@
 -- SBD1
 -- Joins 01 | Datos iniciales de TechStore GT
+-- Requisito: ejecutar examples/01_modelado/tetchStore.ddl una sola vez.
 
 -- Categoría
 INSERT INTO categoria (id_categoria, nombre)
@@ -93,20 +94,5 @@ INSERT INTO detalle_pedido (cantidad, precio_venta, pedido_id_pedido, producto_i
     VALUES (1, 130, 'PED06', 'PRO02');
 
 
--- Comprobar los datos antes de confirmar
-SELECT * FROM categoria ORDER BY id_categoria;
-SELECT * FROM cliente ORDER BY id_cliente;
-SELECT * FROM cliente_telefono ORDER BY cliente_id_cliente, telefono;
-SELECT * FROM producto ORDER BY id_producto;
-SELECT * FROM pedido ORDER BY id_pedido;
-SELECT * FROM detalle_pedido ORDER BY pedido_id_pedido, producto_id_producto;
-
--- Resultado esperado: 3, 4, 6, 6, 6 y 12 filas respectivamente
-SELECT COUNT(*) AS total_categorias FROM categoria;
-SELECT COUNT(*) AS total_clientes FROM cliente;
-SELECT COUNT(*) AS total_telefonos FROM cliente_telefono;
-SELECT COUNT(*) AS total_productos FROM producto;
-SELECT COUNT(*) AS total_pedidos FROM pedido;
-SELECT COUNT(*) AS total_detalles FROM detalle_pedido;
 
 COMMIT;
