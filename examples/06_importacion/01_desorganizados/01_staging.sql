@@ -22,4 +22,4 @@ CREATE TABLE stg_ventas (
 
 
 -- Importar ventas_desorganizadas.csv
-SELECT * FROM stg_ventas;
+SELECT * FROM;
