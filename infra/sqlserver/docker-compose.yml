@@ -1,0 +1,22 @@
+name: sbd1-sqlserver
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sbd1-sqlserver
+
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: Developer
+      MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD:?Configurar MSSQL_SA_PASSWORD en .env}
+
+    ports:
+      - "127.0.0.1:1433:1433"
+
+    volumes:
+      - sqlserver_data:/var/opt/mssql
+
+    stop_grace_period: 1m
+
+volumes:
+  sqlserver_data:
