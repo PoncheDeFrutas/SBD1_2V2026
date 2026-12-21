@@ -25,10 +25,16 @@
 <createdTime>2026-12-08 18:07:05 UTC</createdTime>
 <generatorID>61C91B52-E107-837E-222A-E8F33CBF7DFE</generatorID>
 <ownerDesignName>TechStore</ownerDesignName>
+<constraintName>df_categoria_nombre</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>100 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="DISPONIBLE" description=""/>
+<valueDef value="VENDIDO" description=""/>
+</listOfValues>
+<defaultValue>DISPONIBLE</defaultValue>
 <ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>

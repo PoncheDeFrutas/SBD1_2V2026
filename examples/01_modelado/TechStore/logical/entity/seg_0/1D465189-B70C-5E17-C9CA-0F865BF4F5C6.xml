@@ -28,10 +28,15 @@
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>10</dataTypePrecision>
 <checkConstraint>
-<implementationDef dbType="Generic Constraint" definition="cantidad &gt; 0
-"/>
+<implementationDef dbType="Generic Constraint" definition="cantidad &gt; 0"/>
 </checkConstraint>
 <ownDataTypeParameters>,10,</ownDataTypeParameters>
+<listOfRanges>
+<rangeDef class="oracle.dbtools.crest.model.design.constraint.AVT">
+<beginValue>0</beginValue>
+<endValue>999</endValue>
+</rangeDef>
+</listOfRanges>
 </Attribute>
 <Attribute name="precio_venta" id="4129163B-5B9F-BCAD-8F03-4959CF99C787">
 <createdBy>Josue</createdBy>

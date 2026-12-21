@@ -35,10 +35,16 @@
 <engineerTo>
 <item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
 </engineerTo>
+<constraintName>df_categoria_nombre</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>100 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="DISPONIBLE" description=""/>
+<valueDef value="VENDIDO" description=""/>
+</listOfValues>
+<defaultValue>DISPONIBLE</defaultValue>
 <ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
