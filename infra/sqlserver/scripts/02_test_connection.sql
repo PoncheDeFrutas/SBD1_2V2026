@@ -1,4 +1,7 @@
--- Ejecutar en la base de datos LAB_DB1.
+-- SBD1
+-- Test Oracle Environment Connection
+-- Use LAB_DB1 user to execute this script
+
 SELECT DB_NAME() AS base_datos, @@VERSION AS version_sql_server;
 GO
 
