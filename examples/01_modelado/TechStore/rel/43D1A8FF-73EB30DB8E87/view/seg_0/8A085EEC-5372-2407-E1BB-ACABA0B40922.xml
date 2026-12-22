@@ -1,0 +1,157 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableView class="oracle.dbtools.crest.model.design.relational.TableView" directorySegmentName="seg_0" id="8A085EEC-5372-2407-E1BB-ACABA0B40922" name="VW_PEDIDO_CLIENTE">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-22 00:42:44 UTC</createdTime>
+<generatorID>1C955B6A-37E6-6103-04A2-E64424F734C8</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<userDefined>true</userDefined>
+<userDefinedSQL><![CDATA[SELECT CLIENTE.nombre,
+  PEDIDO.fecha,
+  DETALLE_PEDIDO.cantidad,
+  DETALLE_PEDIDO.precio_venta,
+  PRODUCTO.nombre AS "producto"
+FROM CLIENTE
+  INNER JOIN PEDIDO ON CLIENTE.id_cliente = PEDIDO.id_cliente
+  INNER JOIN DETALLE_PEDIDO ON PEDIDO.id_pedido = DETALLE_PEDIDO.id_pedido
+  INNER JOIN PRODUCTO ON DETALLE_PEDIDO.id_producto = PRODUCTO.id_producto]]></userDefinedSQL>
+<layoutSQL><![CDATA[<?xml version = '1.0' encoding = 'UTF-8'?>
+<ActiveQueryBuilderLayout><SQL>Select CLIENTE.nombre, PEDIDO.fecha, DETALLE_PEDIDO.cantidad, DETALLE_PEDIDO.precio_venta, PRODUCTO.nombre As "producto" From CLIENTE Inner Join PEDIDO On CLIENTE.id_cliente = PEDIDO.id_cliente Inner Join DETALLE_PEDIDO On PEDIDO.id_pedido = DETALLE_PEDIDO.id_pedido Inner Join PRODUCTO On DETALLE_PEDIDO.id_producto = PRODUCTO.id_producto</SQL><SubQueries><SubQuery SQL="Select CLIENTE.nombre, PEDIDO.fecha, DETALLE_PEDIDO.cantidad, DETALLE_PEDIDO.precio_venta, PRODUCTO.nombre As &quot;producto&quot; From CLIENTE Inner Join PEDIDO On CLIENTE.id_cliente = PEDIDO.id_cliente Inner Join DETALLE_PEDIDO On PEDIDO.id_pedido = DETALLE_PEDIDO.id_pedido Inner Join PRODUCTO On DETALLE_PEDIDO.id_producto = PRODUCTO.id_producto"><UnionSubQuery><DataSource SQL="CLIENTE" X="50" Y="20" Height="137" Width="140"/><DataSource SQL="PEDIDO" X="274" Y="46" Height="101" Width="140"/><DataSource SQL="DETALLE_PEDIDO" X="512" Y="65" Height="119" Width="140"/><DataSource SQL="PRODUCTO" X="229" Y="193" Height="101" Width="140"/></UnionSubQuery></SubQuery></SubQueries></ActiveQueryBuilderLayout>]]></layoutSQL>
+<validSQL>false</validSQL>
+<parsed>true</parsed>
+<usedContainers>
+<container containerID="E79E8E48-74B9-76AB-2018-EC38F7C8E004"/>
+<container containerID="385FC96D-04CC-733D-25F5-C48301C908B8"/>
+<container containerID="FE8384CC-6F46-ABA8-4C49-B93A9EB7BE00"/>
+<container containerID="2C0A0438-4BDA-DD34-42CA-42D1B29D5CC8"/>
+</usedContainers>
+<viewElements>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="nombre" id="078257D9-7A4E-D45B-FF9D-5F49EEAD1928">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-22 00:42:44 UTC</createdTime>
+<generatorID>686F156D-8535-AD75-D4A0-1EF29E1EFA3A</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (100 CHAR)</dataType>
+<reference>false</reference>
+<referencedColumn>167CBDBE-93E3-7D8F-6E07-9A96933B06D3</referencedColumn>
+<table>E79E8E48-74B9-76AB-2018-EC38F7C8E004</table>
+<viewID>8A085EEC-5372-2407-E1BB-ACABA0B40922</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="fecha" id="D7E31601-8962-117F-0B46-E60DDF7B6D1F">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-22 00:42:44 UTC</createdTime>
+<generatorID>9C45A0D4-EFCB-06AF-4606-C57051FA4418</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>DATE</dataType>
+<reference>false</reference>
+<referencedColumn>C641CFD9-20E4-FCE9-040C-62C71D12AE1D</referencedColumn>
+<table>385FC96D-04CC-733D-25F5-C48301C908B8</table>
+<viewID>8A085EEC-5372-2407-E1BB-ACABA0B40922</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="cantidad" id="B03A1CD6-00BC-3326-601D-50593815FF14">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-22 00:42:44 UTC</createdTime>
+<generatorID>BA36ED50-F213-D402-0F83-9CD51BB6555B</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>NUMBER (10)</dataType>
+<reference>false</reference>
+<referencedColumn>BA4E6502-B4D1-EBC7-EB9D-53D1D1B9C2E6</referencedColumn>
+<table>FE8384CC-6F46-ABA8-4C49-B93A9EB7BE00</table>
+<viewID>8A085EEC-5372-2407-E1BB-ACABA0B40922</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="precio_venta" id="F6586531-C84A-08D7-6CCE-785ECC5C498C">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-22 00:42:44 UTC</createdTime>
+<generatorID>B9B5AE0E-D615-EA27-680D-0C36906A4443</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>NUMBER (10,2)</dataType>
+<reference>false</reference>
+<referencedColumn>495DD4BF-3DEC-0544-3EDE-4F7026860730</referencedColumn>
+<table>FE8384CC-6F46-ABA8-4C49-B93A9EB7BE00</table>
+<viewID>8A085EEC-5372-2407-E1BB-ACABA0B40922</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="&quot;producto&quot;" id="D0D69965-5D01-1430-968E-A25F9D578649">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-22 00:42:44 UTC</createdTime>
+<generatorID>C82DD9F9-816F-74FA-8593-2B4C86774BD0</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>&quot;producto&quot;</alias>
+<dataType>VARCHAR2 (100 CHAR)</dataType>
+<reference>false</reference>
+<referencedColumn>444F281C-BA2D-621A-5FB2-AD9B1E85154D</referencedColumn>
+<table>2C0A0438-4BDA-DD34-42CA-42D1B29D5CC8</table>
+<viewID>8A085EEC-5372-2407-E1BB-ACABA0B40922</viewID>
+</viewElement>
+</viewElements>
+<usedObjects>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="E79E8E48-74B9-76AB-2018-EC38F7C8E004">
+<container>true</container>
+<tableName>CLIENTE</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="385FC96D-04CC-733D-25F5-C48301C908B8">
+<container>true</container>
+<tableName>PEDIDO</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="FE8384CC-6F46-ABA8-4C49-B93A9EB7BE00">
+<container>true</container>
+<tableName>DETALLE_PEDIDO</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="2C0A0438-4BDA-DD34-42CA-42D1B29D5CC8">
+<container>true</container>
+<tableName>PRODUCTO</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="167CBDBE-93E3-7D8F-6E07-9A96933B06D3">
+<columnName>nombre</columnName>
+<tableName>CLIENTE</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="C641CFD9-20E4-FCE9-040C-62C71D12AE1D">
+<columnName>fecha</columnName>
+<tableName>PEDIDO</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="BA4E6502-B4D1-EBC7-EB9D-53D1D1B9C2E6">
+<columnName>cantidad</columnName>
+<tableName>DETALLE_PEDIDO</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="495DD4BF-3DEC-0544-3EDE-4F7026860730">
+<columnName>precio_venta</columnName>
+<tableName>DETALLE_PEDIDO</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="444F281C-BA2D-621A-5FB2-AD9B1E85154D">
+<columnName>nombre</columnName>
+<tableName>PRODUCTO</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="BA07EB6D-CC41-7128-0C52-2D449E14EDE0">
+<columnName>id_cliente</columnName>
+<tableName>CLIENTE</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="5B70241B-3901-92F2-BD9A-713A4EF7D99B">
+<columnName>id_cliente</columnName>
+<tableName>PEDIDO</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="4D3510FB-21F2-9FAD-E582-4711E642F9B3">
+<columnName>id_pedido</columnName>
+<tableName>PEDIDO</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="937ED34C-E876-CBB4-B8B3-B7D73EF7EA39">
+<columnName>id_pedido</columnName>
+<tableName>DETALLE_PEDIDO</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="B2C48837-60F4-232F-94D1-46C34B9D8657">
+<columnName>id_producto</columnName>
+<tableName>DETALLE_PEDIDO</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="977405DD-EE71-A4BE-7D5B-2AB8D3A9A709">
+<columnName>id_producto</columnName>
+<tableName>PRODUCTO</tableName>
+</UsedObject>
+</usedObjects>
+</TableView>

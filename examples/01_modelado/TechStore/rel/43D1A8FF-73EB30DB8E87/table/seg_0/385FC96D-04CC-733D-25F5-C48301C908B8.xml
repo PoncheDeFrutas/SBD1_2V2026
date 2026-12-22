@@ -31,7 +31,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="CLIENTE_id_cliente" id="5B70241B-3901-92F2-BD9A-713A4EF7D99B">
+<Column name="id_cliente" id="5B70241B-3901-92F2-BD9A-713A4EF7D99B">
 <createdBy>Josue</createdBy>
 <createdTime>2026-12-08 18:07:05 UTC</createdTime>
 <generatorID>A87534F8-724B-6329-18AB-649E9D5523A5</generatorID>

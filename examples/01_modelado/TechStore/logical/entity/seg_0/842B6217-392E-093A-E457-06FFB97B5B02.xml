@@ -5,6 +5,7 @@
 <ownerDesignName>TechStore</ownerDesignName>
 <engineerTo>
 <item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+<item key="7884F531-4C77-1ECE-5D83-7F584368B952" value="true"/>
 </engineerTo>
 <adequatelyNormalized>NO</adequatelyNormalized>
 <expectedVolumes>0</expectedVolumes>
@@ -21,6 +22,7 @@
 <ownerDesignName>TechStore</ownerDesignName>
 <engineerTo>
 <item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+<item key="7884F531-4C77-1ECE-5D83-7F584368B952" value="true"/>
 </engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
@@ -34,6 +36,7 @@
 <ownerDesignName>TechStore</ownerDesignName>
 <engineerTo>
 <item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+<item key="7884F531-4C77-1ECE-5D83-7F584368B952" value="true"/>
 </engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
@@ -47,6 +50,7 @@
 <ownerDesignName>TechStore</ownerDesignName>
 <engineerTo>
 <item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+<item key="7884F531-4C77-1ECE-5D83-7F584368B952" value="true"/>
 </engineerTo>
 <referedAttribute>5AACECC5-7ED0-E3E6-174B-B1F9385EACD1</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
@@ -64,6 +68,7 @@
 <shouldEngineer>false</shouldEngineer>
 <engineerTo>
 <item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="false"/>
+<item key="7884F531-4C77-1ECE-5D83-7F584368B952" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>

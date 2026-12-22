@@ -30,11 +30,6 @@
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>100 CHAR</dataTypeSize>
-<listOfValues>
-<valueDef value="DISPONIBLE" description=""/>
-<valueDef value="VENDIDO" description=""/>
-</listOfValues>
-<defaultValue>DISPONIBLE</defaultValue>
 <ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>

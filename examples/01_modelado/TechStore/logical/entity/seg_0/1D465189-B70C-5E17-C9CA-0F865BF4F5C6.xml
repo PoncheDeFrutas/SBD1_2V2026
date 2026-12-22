@@ -5,6 +5,7 @@
 <ownerDesignName>TechStore</ownerDesignName>
 <engineerTo>
 <item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+<item key="7884F531-4C77-1ECE-5D83-7F584368B952" value="true"/>
 </engineerTo>
 <adequatelyNormalized>NO</adequatelyNormalized>
 <expectedVolumes>0</expectedVolumes>
@@ -21,6 +22,7 @@
 <ownerDesignName>TechStore</ownerDesignName>
 <engineerTo>
 <item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+<item key="7884F531-4C77-1ECE-5D83-7F584368B952" value="true"/>
 </engineerTo>
 <constraintName>ck_cantidad_detalle_pedido</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
@@ -44,6 +46,7 @@
 <ownerDesignName>TechStore</ownerDesignName>
 <engineerTo>
 <item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+<item key="7884F531-4C77-1ECE-5D83-7F584368B952" value="true"/>
 </engineerTo>
 <constraintName>ck_precio_detalle_pedido</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
@@ -63,6 +66,7 @@
 <ownerDesignName>TechStore</ownerDesignName>
 <engineerTo>
 <item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+<item key="7884F531-4C77-1ECE-5D83-7F584368B952" value="true"/>
 </engineerTo>
 <referedAttribute>F7A051E4-3422-69A4-C4D2-E9B2526373EC</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
@@ -78,6 +82,7 @@
 <ownerDesignName>TechStore</ownerDesignName>
 <engineerTo>
 <item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+<item key="7884F531-4C77-1ECE-5D83-7F584368B952" value="true"/>
 </engineerTo>
 <referedAttribute>63729FEB-5DE1-5F96-2700-F9D88D487586</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
@@ -95,6 +100,7 @@
 <shouldEngineer>false</shouldEngineer>
 <engineerTo>
 <item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="false"/>
+<item key="7884F531-4C77-1ECE-5D83-7F584368B952" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>

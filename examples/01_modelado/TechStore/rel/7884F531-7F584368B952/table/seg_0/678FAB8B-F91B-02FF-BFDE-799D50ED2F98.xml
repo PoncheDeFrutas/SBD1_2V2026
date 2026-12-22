@@ -1,16 +1,16 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="42F24AEA-B395-7323-37F2-FE937138C870" name="CLIENTE_TELEFONO">
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="678FAB8B-F91B-02FF-BFDE-799D50ED2F98" name="CLIENTE_TELEFONO">
 <createdBy>Josue</createdBy>
-<createdTime>2026-12-21 19:44:07 UTC</createdTime>
+<createdTime>2026-12-22 00:59:43 UTC</createdTime>
 <generatorID>73E4D10D-1C4F-C2A6-1BED-73A1E4C2A0D9</generatorID>
 <ownerDesignName>TechStore</ownerDesignName>
 <allowColumnReorder>false</allowColumnReorder>
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
-<Column name="telefono" id="CA01F1C4-4B4E-354F-AD17-63C4281974A0">
+<Column name="telefono" id="19589685-0ACA-5CE2-2783-DCEE8B16789F">
 <createdBy>Josue</createdBy>
-<createdTime>2026-12-21 19:44:07 UTC</createdTime>
+<createdTime>2026-12-22 00:59:43 UTC</createdTime>
 <generatorID>5554C170-C051-5592-571F-27D9F516B88E</generatorID>
 <ownerDesignName>TechStore</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
@@ -20,9 +20,9 @@
 <ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="CLIENTE_id_cliente" id="E04D5BDE-6206-B114-E1FE-ABF1DCF73D77">
+<Column name="id_cliente" id="764D0068-A5A3-280D-D1F2-990114D3767F">
 <createdBy>Josue</createdBy>
-<createdTime>2026-12-21 19:44:07 UTC</createdTime>
+<createdTime>2026-12-22 00:59:43 UTC</createdTime>
 <generatorID>75022524-66F7-72DF-1077-AD3C2D1A50A7</generatorID>
 <ownerDesignName>TechStore</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
@@ -33,33 +33,33 @@
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="9264535E-DAA1-7B29-8F23-CCCDC7B91DCD" referredColumn="13405F9D-EB86-3942-D665-229D519B4503"/>
+<colAssociation fkAssociation="7BF92E4D-2F01-7DAE-C1E0-C520E5713B5E" referredColumn="D1B020C6-58AD-079C-ECCA-AB271D21B148"/>
 </associations>
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
-<ind_PK_UK id="6FA38F25-A674-DAFF-452B-94B8A27F5859" name="CLIENTE_TELEFONO_PK">
+<ind_PK_UK id="F3E09FD2-CEEB-B027-D5FB-6CAC153C1362" name="CLIENTE_TELEFONO_PK">
 <createdBy>Josue</createdBy>
-<createdTime>2026-12-21 19:44:07 UTC</createdTime>
+<createdTime>2026-12-22 00:59:43 UTC</createdTime>
 <generatorID>B01D1B98-61B5-DC5B-844B-44B3526639BF</generatorID>
 <ownerDesignName>TechStore</ownerDesignName>
 <pk>true</pk>
 <indexState>Primary Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="CA01F1C4-4B4E-354F-AD17-63C4281974A0"/>
-<colUsage columnID="E04D5BDE-6206-B114-E1FE-ABF1DCF73D77"/>
+<colUsage columnID="19589685-0ACA-5CE2-2783-DCEE8B16789F"/>
+<colUsage columnID="764D0068-A5A3-280D-D1F2-990114D3767F"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="56EF68ED-5A4A-C368-4664-4A7626C78FD4" name="CLIENTE_TELEFONO_CLIENTE_FK">
+<ind_PK_UK id="BF5AB465-7302-5843-3129-4A179EFAC03E" name="CLIENTE_TELEFONO_CLIENTE_FK">
 <createdBy>Josue</createdBy>
-<createdTime>2026-12-21 19:44:07 UTC</createdTime>
+<createdTime>2026-12-22 00:59:43 UTC</createdTime>
 <generatorID>003572B9-32E7-859C-ACBE-CAF481741714</generatorID>
 <ownerDesignName>TechStore</ownerDesignName>
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="E04D5BDE-6206-B114-E1FE-ABF1DCF73D77"/>
+<colUsage columnID="764D0068-A5A3-280D-D1F2-990114D3767F"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>

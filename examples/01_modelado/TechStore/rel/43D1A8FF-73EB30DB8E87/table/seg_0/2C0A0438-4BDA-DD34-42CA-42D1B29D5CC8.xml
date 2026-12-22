@@ -32,7 +32,7 @@
 <ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="CATEGORIA_id_categoria" id="18C384BA-0535-44E9-0A35-33C3C9F807CE">
+<Column name="id_categoria" id="18C384BA-0535-44E9-0A35-33C3C9F807CE">
 <createdBy>Josue</createdBy>
 <createdTime>2026-12-08 18:07:05 UTC</createdTime>
 <generatorID>9E5559DB-7AF5-19DC-4340-FF4F142DBC3E</generatorID>

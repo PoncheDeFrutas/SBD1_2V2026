@@ -4,7 +4,9 @@
 <createdTime>2026-12-04 03:25:07 UTC</createdTime>
 <ownerDesignName>TechStore</ownerDesignName>
 <engineerTo>
+<item key="A54DE9B9-D501-FFEC-6BC1-47B75F10BFCD" value="true"/>
 <item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+<item key="7884F531-4C77-1ECE-5D83-7F584368B952" value="true"/>
 </engineerTo>
 <adequatelyNormalized>NO</adequatelyNormalized>
 <expectedVolumes>0</expectedVolumes>
@@ -20,7 +22,9 @@
 <createdTime>2026-12-04 03:25:23 UTC</createdTime>
 <ownerDesignName>TechStore</ownerDesignName>
 <engineerTo>
+<item key="A54DE9B9-D501-FFEC-6BC1-47B75F10BFCD" value="true"/>
 <item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+<item key="7884F531-4C77-1ECE-5D83-7F584368B952" value="true"/>
 </engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
@@ -33,18 +37,15 @@
 <createdTime>2026-12-04 03:25:43 UTC</createdTime>
 <ownerDesignName>TechStore</ownerDesignName>
 <engineerTo>
+<item key="A54DE9B9-D501-FFEC-6BC1-47B75F10BFCD" value="true"/>
 <item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="true"/>
+<item key="7884F531-4C77-1ECE-5D83-7F584368B952" value="true"/>
 </engineerTo>
 <constraintName>df_categoria_nombre</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>100 CHAR</dataTypeSize>
-<listOfValues>
-<valueDef value="DISPONIBLE" description=""/>
-<valueDef value="VENDIDO" description=""/>
-</listOfValues>
-<defaultValue>DISPONIBLE</defaultValue>
 <ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
@@ -55,7 +56,9 @@
 <ownerDesignName>TechStore</ownerDesignName>
 <shouldEngineer>false</shouldEngineer>
 <engineerTo>
+<item key="A54DE9B9-D501-FFEC-6BC1-47B75F10BFCD" value="true"/>
 <item key="43D1A8FF-8FED-1008-6E57-73EB30DB8E87" value="false"/>
+<item key="7884F531-4C77-1ECE-5D83-7F584368B952" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>

@@ -47,7 +47,7 @@
 <ownDataTypeParameters>,10,2</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="PEDIDO_id_pedido" id="937ED34C-E876-CBB4-B8B3-B7D73EF7EA39">
+<Column name="id_pedido" id="937ED34C-E876-CBB4-B8B3-B7D73EF7EA39">
 <createdBy>Josue</createdBy>
 <createdTime>2026-12-08 18:07:05 UTC</createdTime>
 <generatorID>454E244E-549A-7CBD-773F-B41800E2A34E</generatorID>
@@ -63,7 +63,7 @@
 <colAssociation fkAssociation="703D7574-CC08-C61B-3D6A-6A960AABF456" referredColumn="4D3510FB-21F2-9FAD-E582-4711E642F9B3"/>
 </associations>
 </Column>
-<Column name="PRODUCTO_id_producto" id="B2C48837-60F4-232F-94D1-46C34B9D8657">
+<Column name="id_producto" id="B2C48837-60F4-232F-94D1-46C34B9D8657">
 <createdBy>Josue</createdBy>
 <createdTime>2026-12-08 18:07:05 UTC</createdTime>
 <generatorID>19E68387-3162-9DD0-B0F6-CED012C9FF7A</generatorID>

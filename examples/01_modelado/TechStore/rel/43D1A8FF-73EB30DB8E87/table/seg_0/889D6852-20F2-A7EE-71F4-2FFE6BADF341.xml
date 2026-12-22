@@ -20,7 +20,7 @@
 <ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="CLIENTE_id_cliente" id="3A90A8D2-CA25-1571-B74D-F0691686486D">
+<Column name="id_cliente" id="3A90A8D2-CA25-1571-B74D-F0691686486D">
 <createdBy>Josue</createdBy>
 <createdTime>2026-12-08 21:15:07 UTC</createdTime>
 <generatorID>75022524-66F7-72DF-1077-AD3C2D1A50A7</generatorID>

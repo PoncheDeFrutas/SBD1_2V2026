@@ -14,6 +14,10 @@
 <display>false</display>
 <notation>2</notation>
 <objectViews>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntityView" oid="1C955B6A-37E6-6103-04A2-E64424F734C8" otype="EntityView" vid="3AA8E62B-4475-DCCB-84B9-FE9CCC816483">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="51" y="424" width="330" height="135"/>
+</OView>
 <OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="1D465189-B70C-5E17-C9CA-0F865BF4F5C6" otype="Entity" vid="3B893636-2423-BB40-2017-5859FC76F5C2">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
 <bounds x="728" y="61" width="255" height="106"/>
