@@ -4,7 +4,7 @@
 SET SERVEROUTPUT ON;
 
 -- 1. La venta y el descuento quedan pendientes.
-INSERT INTO detalle_pedido (cantidad, precio_venta, pedido_id_pedido, producto_id_producto)
+INSERT INTO detalle_pedido (cantidad, precio_venta, id_pedido, id_producto)
     VALUES (3, 350, 'PED02', 'PRO01');
 
 SELECT * FROM inventario WHERE id_producto = 'PRO01';
@@ -15,7 +15,7 @@ SELECT * FROM inventario WHERE id_producto = 'PRO01';
 -- Stock: 10. El cambio del trigger también se revierte.
 
 -- 2. Confirmar la venta.
-INSERT INTO detalle_pedido (cantidad, precio_venta, pedido_id_pedido, producto_id_producto)
+INSERT INTO detalle_pedido (cantidad, precio_venta, id_pedido, id_producto)
     VALUES (3, 350, 'PED02', 'PRO01');
 
 COMMIT;
@@ -26,7 +26,7 @@ SELECT * FROM inventario WHERE id_producto = 'PRO01';
 
 -- 3. Restablecer borrando el detalle; el trigger devuelve las unidades.
 DELETE FROM detalle_pedido
-WHERE pedido_id_pedido = 'PED02' AND producto_id_producto = 'PRO01';
+WHERE id_pedido = 'PED02' AND id_producto = 'PRO01';
 COMMIT;
 
 SELECT * FROM inventario WHERE id_producto = 'PRO01';
@@ -35,7 +35,7 @@ SELECT * FROM inventario WHERE id_producto = 'PRO01';
 -- 4. Ejemplo opcional: capturar el error del trigger con PL/SQL.
 -- Ejecutar sin cambios pendientes ajenos a esta práctica.
 BEGIN
-    INSERT INTO detalle_pedido (cantidad, precio_venta, pedido_id_pedido, producto_id_producto)
+    INSERT INTO detalle_pedido (cantidad, precio_venta, id_pedido, id_producto)
         VALUES (12, 350, 'PED02', 'PRO01');
     COMMIT;
 EXCEPTION

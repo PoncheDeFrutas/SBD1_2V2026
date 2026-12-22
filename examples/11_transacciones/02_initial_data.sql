@@ -1,6 +1,6 @@
 -- SBD1
 -- Transacciones 02 | Datos iniciales de inventario
--- Requisito: datos de examples/09_joins/01_initial_data.sql.
+-- Requisito: preparacion/02_datos_joins.sql (si no hay datos cargados).
 -- Ejecutar una sola vez.
 
 INSERT INTO inventario (id_producto, stock) VALUES ('PRO01', 10);
@@ -19,4 +19,4 @@ ORDER BY p.id_producto;
 
 -- La línea PED02-PRO01 aún no debe existir.
 SELECT * FROM detalle_pedido
-WHERE pedido_id_pedido = 'PED02' AND producto_id_producto = 'PRO01';
+WHERE id_pedido = 'PED02' AND id_producto = 'PRO01';

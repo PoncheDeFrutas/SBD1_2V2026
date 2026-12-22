@@ -12,7 +12,7 @@ AND name IN ('TRG_DETALLE_STOCK', 'TRG_DETALLE_DEVOLVER', 'TRG_DETALLE_AJUSTAR')
 ALTER TRIGGER trg_detalle_stock DISABLE;
 
 -- Al quedar desactivado, el INSERT no descuenta.
-INSERT INTO detalle_pedido (cantidad, precio_venta, pedido_id_pedido, producto_id_producto)
+INSERT INTO detalle_pedido (cantidad, precio_venta, id_pedido, id_producto)
     VALUES (3, 350, 'PED02', 'PRO01');
 
 SELECT * FROM inventario WHERE id_producto = 'PRO01';

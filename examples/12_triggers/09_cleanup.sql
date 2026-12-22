@@ -18,7 +18,7 @@ DROP TRIGGER trg_detalle_ajustar;
 
 -- 2. Restablecer únicamente las filas de práctica.
 DELETE FROM detalle_pedido
-WHERE pedido_id_pedido = 'PED02' AND producto_id_producto = 'PRO01';
+WHERE id_pedido = 'PED02' AND id_producto = 'PRO01';
 
 UPDATE inventario SET stock = 10 WHERE id_producto = 'PRO01';
 UPDATE inventario SET stock = 15 WHERE id_producto = 'PRO02';

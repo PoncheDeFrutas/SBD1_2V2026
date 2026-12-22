@@ -23,7 +23,7 @@ END;
 /
 
 -- 1. Una venta dispara el descuento y registra el cambio de inventario.
-INSERT INTO detalle_pedido (cantidad, precio_venta, pedido_id_pedido, producto_id_producto)
+INSERT INTO detalle_pedido (cantidad, precio_venta, id_pedido, id_producto)
     VALUES (3, 350, 'PED02', 'PRO01');
 
 SELECT * FROM inventario WHERE id_producto = 'PRO01';

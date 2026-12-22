@@ -5,7 +5,7 @@
 ROLLBACK;
 
 DELETE FROM detalle_pedido
-WHERE pedido_id_pedido = 'PED02' AND producto_id_producto = 'PRO01';
+WHERE id_pedido = 'PED02' AND id_producto = 'PRO01';
 
 UPDATE inventario SET stock = 10 WHERE id_producto = 'PRO01';
 COMMIT;
