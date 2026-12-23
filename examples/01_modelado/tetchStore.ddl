@@ -1,5 +1,5 @@
 -- Generado por Oracle SQL Developer Data Modeler 24.3.1.351.0831
---   en:        2026-12-11 12:19:24 CST
+--   en:        2026-12-23 11:50:42 CST
 --   sitio:      Oracle Database 11g
 --   tipo:      Oracle Database 11g
 
@@ -37,26 +37,26 @@ ALTER TABLE CLIENTE
 
 CREATE TABLE CLIENTE_TELEFONO 
     ( 
-     telefono           VARCHAR2 (25 CHAR)  NOT NULL , 
-     CLIENTE_id_cliente VARCHAR2 (10 CHAR)  NOT NULL 
+     telefono   VARCHAR2 (25 CHAR)  NOT NULL , 
+     id_cliente VARCHAR2 (10 CHAR)  NOT NULL 
     ) 
 ;
 
 ALTER TABLE CLIENTE_TELEFONO 
-    ADD CONSTRAINT CLIENTE_TELEFONO_PK PRIMARY KEY ( telefono, CLIENTE_id_cliente ) ;
+    ADD CONSTRAINT CLIENTE_TELEFONO_PK PRIMARY KEY ( telefono, id_cliente ) ;
 
 CREATE TABLE DETALLE_PEDIDO 
     ( 
-     cantidad             NUMBER (10)  NOT NULL , 
-     precio_venta         NUMBER (10,2)  NOT NULL , 
-     PEDIDO_id_pedido     VARCHAR2 (10 CHAR)  NOT NULL , 
-     PRODUCTO_id_producto VARCHAR2 (10 CHAR)  NOT NULL 
+     cantidad     NUMBER (10)  NOT NULL , 
+     precio_venta NUMBER (10,2)  NOT NULL , 
+     id_pedido    VARCHAR2 (10 CHAR)  NOT NULL , 
+     id_producto  VARCHAR2 (10 CHAR)  NOT NULL 
     ) 
 ;
 
 ALTER TABLE DETALLE_PEDIDO 
     ADD CONSTRAINT ck_cantidad_detalle_pedido 
-    CHECK (cantidad > 0) 
+    CHECK (cantidad > 0  OR cantidad BETWEEN 0 AND 999) 
 ;
 
 ALTER TABLE DETALLE_PEDIDO 
@@ -65,13 +65,28 @@ ALTER TABLE DETALLE_PEDIDO
 ;
 
 ALTER TABLE DETALLE_PEDIDO 
-    ADD CONSTRAINT DETALLE_PEDIDO_PK PRIMARY KEY ( PEDIDO_id_pedido, PRODUCTO_id_producto ) ;
+    ADD CONSTRAINT DETALLE_PEDIDO_PK PRIMARY KEY ( id_pedido, id_producto ) ;
+
+CREATE TABLE inventario 
+    ( 
+     stock       NUMBER (10)  NOT NULL , 
+     id_producto VARCHAR2 (10 CHAR)  NOT NULL 
+    ) 
+;
+
+ALTER TABLE inventario 
+    ADD 
+    CHECK (stock > 0) 
+;
+
+ALTER TABLE inventario 
+    ADD CONSTRAINT inventario_PK PRIMARY KEY ( id_producto ) ;
 
 CREATE TABLE PEDIDO 
     ( 
-     id_pedido          VARCHAR2 (10 CHAR)  NOT NULL , 
-     fecha              DATE  NOT NULL , 
-     CLIENTE_id_cliente VARCHAR2 (10 CHAR)  NOT NULL 
+     id_pedido  VARCHAR2 (10 CHAR)  NOT NULL , 
+     fecha      DATE  NOT NULL , 
+     id_cliente VARCHAR2 (10 CHAR)  NOT NULL 
     ) 
 ;
 
@@ -80,9 +95,9 @@ ALTER TABLE PEDIDO
 
 CREATE TABLE PRODUCTO 
     ( 
-     id_producto            VARCHAR2 (10 CHAR)  NOT NULL , 
-     nombre                 VARCHAR2 (100 CHAR)  NOT NULL , 
-     CATEGORIA_id_categoria VARCHAR2 (10 CHAR)  NOT NULL 
+     id_producto  VARCHAR2 (10 CHAR)  NOT NULL , 
+     nombre       VARCHAR2 (100 CHAR)  NOT NULL , 
+     id_categoria VARCHAR2 (10 CHAR)  NOT NULL 
     ) 
 ;
 
@@ -92,7 +107,7 @@ ALTER TABLE PRODUCTO
 ALTER TABLE CLIENTE_TELEFONO 
     ADD CONSTRAINT CLIENTE_TELEFONO_CLIENTE_FK FOREIGN KEY 
     ( 
-     CLIENTE_id_cliente
+     id_cliente
     ) 
     REFERENCES CLIENTE 
     ( 
@@ -103,7 +118,7 @@ ALTER TABLE CLIENTE_TELEFONO
 ALTER TABLE DETALLE_PEDIDO 
     ADD CONSTRAINT DETALLE_PEDIDO_PEDIDO_FK FOREIGN KEY 
     ( 
-     PEDIDO_id_pedido
+     id_pedido
     ) 
     REFERENCES PEDIDO 
     ( 
@@ -114,7 +129,18 @@ ALTER TABLE DETALLE_PEDIDO
 ALTER TABLE DETALLE_PEDIDO 
     ADD CONSTRAINT DETALLE_PEDIDO_PRODUCTO_FK FOREIGN KEY 
     ( 
-     PRODUCTO_id_producto
+     id_producto
+    ) 
+    REFERENCES PRODUCTO 
+    ( 
+     id_producto
+    ) 
+;
+
+ALTER TABLE inventario 
+    ADD CONSTRAINT inventario_PRODUCTO_FK FOREIGN KEY 
+    ( 
+     id_producto
     ) 
     REFERENCES PRODUCTO 
     ( 
@@ -125,7 +151,7 @@ ALTER TABLE DETALLE_PEDIDO
 ALTER TABLE PEDIDO 
     ADD CONSTRAINT PEDIDO_CLIENTE_FK FOREIGN KEY 
     ( 
-     CLIENTE_id_cliente
+     id_cliente
     ) 
     REFERENCES CLIENTE 
     ( 
@@ -136,7 +162,7 @@ ALTER TABLE PEDIDO
 ALTER TABLE PRODUCTO 
     ADD CONSTRAINT PRODUCTO_CATEGORIA_FK FOREIGN KEY 
     ( 
-     CATEGORIA_id_categoria
+     id_categoria
     ) 
     REFERENCES CATEGORIA 
     ( 
@@ -144,14 +170,26 @@ ALTER TABLE PRODUCTO
     ) 
 ;
 
+CREATE OR REPLACE VIEW VW_PEDIDO_CLIENTE  AS
+SELECT CLIENTE.nombre,
+  PEDIDO.fecha,
+  DETALLE_PEDIDO.cantidad,
+  DETALLE_PEDIDO.precio_venta,
+  PRODUCTO.nombre AS "producto"
+FROM CLIENTE
+  INNER JOIN PEDIDO ON CLIENTE.id_cliente = PEDIDO.id_cliente
+  INNER JOIN DETALLE_PEDIDO ON PEDIDO.id_pedido = DETALLE_PEDIDO.id_pedido
+  INNER JOIN PRODUCTO ON DETALLE_PEDIDO.id_producto = PRODUCTO.id_producto 
+;
+
 
 
 -- Informe de Resumen de Oracle SQL Developer Data Modeler: 
 -- 
--- CREATE TABLE                             6
+-- CREATE TABLE                             7
 -- CREATE INDEX                             0
--- ALTER TABLE                             14
--- CREATE VIEW                              0
+-- ALTER TABLE                             17
+-- CREATE VIEW                              1
 -- ALTER VIEW                               0
 -- CREATE PACKAGE                           0
 -- CREATE PACKAGE BODY                      0
