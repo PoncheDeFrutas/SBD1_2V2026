@@ -16,7 +16,6 @@ FROM CLIENTE
   INNER JOIN PRODUCTO ON DETALLE_PEDIDO.id_producto = PRODUCTO.id_producto]]></userDefinedSQL>
 <layoutSQL><![CDATA[<?xml version = '1.0' encoding = 'UTF-8'?>
 <ActiveQueryBuilderLayout><SQL>Select CLIENTE.nombre, PEDIDO.fecha, DETALLE_PEDIDO.cantidad, DETALLE_PEDIDO.precio_venta, PRODUCTO.nombre As "producto" From CLIENTE Inner Join PEDIDO On CLIENTE.id_cliente = PEDIDO.id_cliente Inner Join DETALLE_PEDIDO On PEDIDO.id_pedido = DETALLE_PEDIDO.id_pedido Inner Join PRODUCTO On DETALLE_PEDIDO.id_producto = PRODUCTO.id_producto</SQL><SubQueries><SubQuery SQL="Select CLIENTE.nombre, PEDIDO.fecha, DETALLE_PEDIDO.cantidad, DETALLE_PEDIDO.precio_venta, PRODUCTO.nombre As &quot;producto&quot; From CLIENTE Inner Join PEDIDO On CLIENTE.id_cliente = PEDIDO.id_cliente Inner Join DETALLE_PEDIDO On PEDIDO.id_pedido = DETALLE_PEDIDO.id_pedido Inner Join PRODUCTO On DETALLE_PEDIDO.id_producto = PRODUCTO.id_producto"><UnionSubQuery><DataSource SQL="CLIENTE" X="50" Y="20" Height="137" Width="140"/><DataSource SQL="PEDIDO" X="274" Y="46" Height="101" Width="140"/><DataSource SQL="DETALLE_PEDIDO" X="512" Y="65" Height="119" Width="140"/><DataSource SQL="PRODUCTO" X="229" Y="193" Height="101" Width="140"/></UnionSubQuery></SubQuery></SubQueries></ActiveQueryBuilderLayout>]]></layoutSQL>
-<validSQL>false</validSQL>
 <parsed>true</parsed>
 <usedContainers>
 <container containerID="E79E8E48-74B9-76AB-2018-EC38F7C8E004"/>

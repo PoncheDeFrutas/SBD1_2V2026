@@ -1,0 +1,69 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F0F28CD2-3495-0E85-070F-CE1D17CFCB21" name="inventario">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-22 22:58:18 UTC</createdTime>
+<generatorID>8E0BD42C-A3DE-ABD3-C2CB-B882C323202C</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="stock" id="5515DA4E-CF69-E8BC-3D45-CFBBD29358AD">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-22 22:58:18 UTC</createdTime>
+<generatorID>30D47AC1-963C-7446-EF5F-1E2EABD4FD10</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="stock &gt; 0
+"/>
+</checkConstraint>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_producto" id="7AD42D70-FB9A-C260-6097-557FF3410848">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-22 22:58:18 UTC</createdTime>
+<generatorID>D3274B1D-3D82-79AB-C6D9-A6AA57350442</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5587E689-B73D-ADE9-B2BF-5275277F7449" referredColumn="977405DD-EE71-A4BE-7D5B-2AB8D3A9A709"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="64839CF2-63D4-A40F-4919-FA9F15D7E3DA" name="inventario_PK">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-22 22:58:18 UTC</createdTime>
+<generatorID>13F09204-DB22-379A-5A7C-370076C26A67</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7AD42D70-FB9A-C260-6097-557FF3410848"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="061825FE-0B0D-D027-C52B-A604AE2D264C" name="inventario_PRODUCTO_FK">
+<createdBy>Josue</createdBy>
+<createdTime>2026-12-22 22:58:18 UTC</createdTime>
+<generatorID>17D9FD76-1B84-BCEB-8B4C-B43A07C58293</generatorID>
+<ownerDesignName>TechStore</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7AD42D70-FB9A-C260-6097-557FF3410848"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
