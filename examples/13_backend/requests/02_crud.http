@@ -1,0 +1,33 @@
+@baseUrl = http://localhost:3000
+
+### Read categories
+GET {{baseUrl}}/categories
+
+### Create category
+POST {{baseUrl}}/categories
+Content-Type: application/json
+
+{
+    "id": "CAT99",
+    "nombre": "Accesorios"
+}
+
+### Update category
+PUT {{baseUrl}}/categories/CAT99
+Content-Type: application/json
+
+{
+    "nombre": "Accesorios y complementos"
+}
+
+### Delete category
+DELETE {{baseUrl}}/categories/CAT99
+
+
+### Invalid Category
+POST {{baseUrl}}/categories
+Content-Type: application/json
+
+{
+    "id": "CAT01"
+}
