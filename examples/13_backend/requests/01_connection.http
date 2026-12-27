@@ -1,0 +1,10 @@
+### Verify the health of the backend server
+GET http://localhost:3000/health 
+
+###
+GET http://localhost:3000/health/db
+
+###
+GET http://localhost:3000/products
+
+
