@@ -20,11 +20,13 @@ app.get("/health/db", async (req, res) => {
     res.status(200).json({ status: "Database connection successful", data: result.rows });
 });
 
+app.use("/products", products);
+
+// Catch-all route for undefined endpoints
 app.use((req, res) => {
     res.status(404).json({ error: "Route not found" });
 });
 
-app.use("/products", products);
 
 // Initialize the database connection pool before starting the server
 await initDB(); 
