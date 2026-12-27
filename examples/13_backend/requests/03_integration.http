@@ -1,0 +1,40 @@
+@baseUrl = http://localhost:3000
+
+### Product catalog using a view
+GET {{baseUrl}}/products/catalog
+
+### Order total using a function
+GET {{baseUrl}}/orders/PED01/total
+
+### Create a valid order
+POST {{baseUrl}}/orders
+Content-Type: application/json
+
+{
+    "id_pedido": "PED99",
+    "id_cliente": "CLI01",
+    "id_producto": "PRO01",
+    "cantidad": 3,
+    "precio": 350
+}
+
+### Order total
+GET {{baseUrl}}/orders/PED99/total
+
+### Insufficient stock
+POST {{baseUrl}}/orders
+Content-Type: application/json
+
+{
+    "id_pedido": "PED98",
+    "id_cliente": "CLI01",
+    "id_producto": "PRO01",
+    "cantidad": 100,
+    "precio": 350
+}
+
+### Verify rollback
+GET {{baseUrl}}/orders/PED98/total
+
+### Verify inventory
+GET {{baseUrl}}/products/catalog
