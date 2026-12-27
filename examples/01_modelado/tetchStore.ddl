@@ -76,7 +76,7 @@ CREATE TABLE inventario
 
 ALTER TABLE inventario 
     ADD 
-    CHECK (stock > 0) 
+    CHECK (stock >= 0)
 ;
 
 ALTER TABLE inventario 
