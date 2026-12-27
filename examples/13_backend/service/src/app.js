@@ -4,6 +4,8 @@ import "dotenv/config";
 import { initDB, execute } from "./db.js";
 
 import products from "./routes/products.js";
+import categories from "./routes/categories.js";
+import orders from "./routes/orders.js"
 
 const app = express();
 
@@ -21,6 +23,8 @@ app.get("/health/db", async (req, res) => {
 });
 
 app.use("/products", products);
+app.use("/categories", categories);
+app.use("/orders", orders);
 
 // Catch-all route for undefined endpoints
 app.use((req, res) => {

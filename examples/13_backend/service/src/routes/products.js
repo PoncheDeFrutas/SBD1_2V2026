@@ -6,7 +6,9 @@ const router = Router();
 
 // Get all products
 router.get("/", async (req, res) => {
-    const result = await execute("SELECT * FROM producto");
+    const result = await execute(
+        "SELECT * FROM producto"
+    );
     
     res.json(result.rows);
 });
