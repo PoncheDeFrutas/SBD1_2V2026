@@ -23,7 +23,7 @@ router.post("/", async (req, res) => {
     }
 
     await execute(
-        `BEGIN sp_backend_categoria(:id, :nombre) END;`,
+        "BEGIN sp_backend_categoria(:id, :nombre); END;",
         { id, nombre },
         { autoCommit: true }
     );
