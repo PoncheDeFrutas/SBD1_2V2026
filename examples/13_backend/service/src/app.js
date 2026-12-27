@@ -1,13 +1,13 @@
 import express from "express";
 import "dotenv/config";
 
-import { initDB, getConnection } from "./db.js";
+import { initDB, execute } from "./db.js";
+
 import products from "./routes/products.js";
 
 const app = express();
-app.use(express.json());
-app.use("/products", products);
 
+app.use(express.json());
 
 // Health check endpoint
 app.get("/health", (req, res) => {
@@ -16,18 +16,16 @@ app.get("/health", (req, res) => {
 
 // Health check endpoint for database connection
 app.get("/health/db", async (req, res) => {
-    let connection;
-    try {
-        connection = await getConnection();
-        res.status(200).json({ status: "Database connection successful" });
-    } catch (error) {
-        console.error("Database connection error:", error);
-        res.status(500).json({ status: "Database connection failed", error: error.message });
-    } finally {
-        if (connection) {
-            await connection.close();
-        }
-    }
+    const result = await execute("SELECT 1 FROM dual");
+    res.status(200).json({ status: "Database connection successful", data: result.rows });
+});
+
+
+app.use("/products", products);
+
+
+app.use((req, res) => {
+    res.status(404).json({ error: "Route not found" });
 });
 
 
