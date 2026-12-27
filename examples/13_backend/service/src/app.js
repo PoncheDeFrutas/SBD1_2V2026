@@ -1,12 +1,13 @@
 import express from "express";
-import OracleDB from "oracledb";
 import "dotenv/config";
 
 import { initDB, getConnection } from "./db.js";
-
+import products from "./routes/products.js";
 
 const app = express();
 app.use(express.json());
+app.use("/products", products);
+
 
 // Health check endpoint
 app.get("/health", (req, res) => {
