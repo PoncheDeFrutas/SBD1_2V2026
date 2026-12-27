@@ -1,17 +1,19 @@
+@baseUrl = http://localhost:3000
+
 ### Verify the health of the backend server
-GET http://localhost:3000/health 
+GET {{baseUrl}}/health 
 
 ### Verify the health of the database connection
-GET http://localhost:3000/health/db
+GET {{baseUrl}}/health/db
 
 ### Get all products
-GET http://localhost:3000/products
+GET {{baseUrl}}/products
 
 ### Get an existing product
-GET http://localhost:3000/products/PRO01
+GET {{baseUrl}}/products/PRO01
 
 ### Get another product
-GET http://localhost:3000/products/PRO08
+GET {{baseUrl}}/products/PRO08
 
 ### Product not found
-GET http://localhost:3000/products/PRO99
+GET {{baseUrl}}/products/PRO99

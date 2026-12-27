@@ -22,7 +22,7 @@ GRANT EXECUTE ON fn_backend_total_pedido TO techstore_api;
 GRANT EXECUTE ON fn_backend_stock TO techstore_api;
 GRANT EXECUTE ON sp_backend_categoria TO techstore_api;
 GRANT EXECUTE ON sp_backend_venta TO techstore_api;
-
+GRANT UPDATE, DELETE ON categoria TO techstore_api;
 
 -- Permitir registrar un detalle directamente.
 -- El trigger descuenta el stock sin conceder UPDATE sobre inventario.
