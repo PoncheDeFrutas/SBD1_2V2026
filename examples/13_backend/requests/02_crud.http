@@ -3,6 +3,9 @@
 ### Read categories
 GET {{baseUrl}}/categories
 
+### Read categories
+GET {{baseUrl}}/categories/CAT99
+
 ### Create category
 POST {{baseUrl}}/categories
 Content-Type: application/json

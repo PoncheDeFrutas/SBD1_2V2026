@@ -12,6 +12,24 @@ router.get("/", async (req, res) => {
     res.json(result.rows);
 });
 
+// Get all categories
+router.get("/:id", async (req, res) => {
+    const result = await execute (
+        `SELECT * FROM categoria WHERE id_categoria = :id`,
+        { id: req.params.id }
+    );
+
+    if (result.rows.length === 0) {
+        return res.status(404).json({ 
+            error: "Category not found" 
+        });
+    }
+
+    res.json(result.rows[0]);
+});
+
+
+
 // Create a category using a procedure
 router.post("/", async (req, res) => {
     const { id, nombre } = req.body ?? {};
